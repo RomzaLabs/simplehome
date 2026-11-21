@@ -1,5 +1,14 @@
 [
   {
+    "title": "Death of a Unicorn",
+    "year": "2025",
+    "rating": "2 Stars",
+    "watchedDate": "November 20, 2026",
+    "watchedDateRaw": "2026-11-20",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/3/9/7/3/6/1039736-death-of-a-unicorn-0-600-0-900-crop.jpg?v=973751852e",
+    "link": "https://letterboxd.com/rommeltj/film/death-of-a-unicorn/"
+  },
+  {
     "title": "Godzilla Minus Zero",
     "year": "2026",
     "rating": "4 Stars",
@@ -439,14 +448,5 @@
     "watchedDateRaw": "2019-12-29",
     "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/2/3/6/2/362362-good-time-0-600-0-900-crop.jpg?v=f7b17715d2",
     "link": "https://letterboxd.com/rommeltj/film/good-time/"
-  },
-  {
-    "title": "The Farewell",
-    "year": "2019",
-    "rating": "5 Stars",
-    "watchedDate": "December 28, 2019",
-    "watchedDateRaw": "2019-12-28",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/3/6/9/7/493697-the-farewell-0-600-0-900-crop.jpg?v=115ef58791",
-    "link": "https://letterboxd.com/rommeltj/film/the-farewell-2019/"
   }
 ]
